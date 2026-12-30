@@ -21,6 +21,5 @@ Public posts are visible to everyone. Do not share recordings, transcript text, 
 | Destination | Link |
 | --- | --- |
 | Official website | [viaim.ai](https://www.viaim.ai/) |
-| Feature voting | [viaim Frill](https://viaim.frill.co/) |
 | Discord community | [Discord](https://discord.gg/MKU7ntbPEv) |
 | Private support | [service@viaim.ai](mailto:service@viaim.ai) |
